@@ -4,7 +4,7 @@ class SharedFeaturePortal extends StatelessWidget {
   final String title;
   final String userToken;
   final Map<String, dynamic> config;
-  // Callback to send data back to the main app
+
   final Function(Map<String, dynamic>) onActionComplete;
 
   const SharedFeaturePortal({
